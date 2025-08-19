@@ -151,6 +151,3 @@ Dúvidas comuns (troubleshooting)
 - 'mvn' não é reconhecido: instale o Maven ou rode com .\run.ps1 (Windows).
 - Erro de segredo JWT curto: aumente o tamanho de api.security.jwt.secret (use 32+ chars).
 
-Licença
--------
-Uso educacional; adapte uma licença (ex.: MIT) conforme sua necessidade.
